@@ -1,5 +1,9 @@
 # Introduction
-Welcome to the Jeremy_Chan wiki page!
+Welcome to the Jeremy Chan wiki page!
+
+Information:
+* Program: Bioinformatics & Computational Biology Specialist (4th year)
+* Email address: jeremych.chan@mail.utoronto.ca
 
 This page will be used to store my journal entries as the semester progresses.
 
