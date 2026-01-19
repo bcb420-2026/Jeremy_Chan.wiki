@@ -7,6 +7,7 @@ Familiarise myself with the basic course info (setting up journals, plagiarism, 
 
 ### Duration
 Estimated time: 2 hours
+
 (Actual) time taken: 2 hours
 
 ***
@@ -53,6 +54,7 @@ Review the basics of coding in R and what coding style to adhere to throughout t
 
 ### Duration
 Estimated time: 2 hours
+
 (Actual) time taken: 2 hours
 
 ***
@@ -101,7 +103,8 @@ Review the basics of bioinformatics, its databases and analyses
 
 ### Duration
 Estimated time: 2 hours
-(Actual) time taken: hours
+
+(Actual) time taken: 2 hours
 
 ***
 
