@@ -95,7 +95,7 @@ Estimated time: 2 hours
 ## Bioinfo basics
 
 ### Objective:
-Review the basics of bioinformatic, its databases and analyses
+Review the basics of bioinformatics, its databases and analyses
 
 ***
 
@@ -105,3 +105,8 @@ Estimated time: 2 hours
 
 ***
 
+### 2. Abstractions for Bioinformatics
+
+* Abstracting biology = creating concepts which map to biological entities which we can represent in a computer
+* Manipulating its representation
+* eg. Polymer - 20 letter amino acid code | Molecular conformation - XYZ coordinates, matrices | Molecular interactions - Node-edge graphs
