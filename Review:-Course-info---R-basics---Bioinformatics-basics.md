@@ -1,6 +1,6 @@
 ## Course info (January 19th, 2026)
 
-### Objective:
+### Objective
 Familiarise myself with the basic course info (setting up journals, plagiarism, etiquette, etc)
 
 ***
@@ -47,7 +47,7 @@ For signing comments on discussion pages:
 
 ## R basics
 
-### Objective:
+### Objective
 Review the basics of coding in R and what coding style to adhere to throughout the course
 
 ***
@@ -96,7 +96,7 @@ Estimated time: 2 hours
 
 ## Bioinfo basics
 
-### Objective:
+### Objective
 Review the basics of bioinformatics, its databases and analyses
 
 ***
@@ -113,3 +113,7 @@ Estimated time: 2 hours
 * Abstracting biology = creating concepts which map to biological entities which we can represent in a computer
 * Manipulating its representation
 * eg. Polymer - 20 letter amino acid code | Molecular conformation - XYZ coordinates, matrices | Molecular interactions - Node-edge graphs
+
+## Conclusions
+
+Overall, I feel more confident in completing the assignments because it was a good refresher of previous content that I've seen before. I specifically found the slides part of the Bioinfo basics helpful because they included good visuals to consolidate the information that would be confusing otherwise (ex. abstractions). I also appreciate the reminder of the full disclosure plagiarism policy and how to best adhere to it (ex. the terms that were provided). 
