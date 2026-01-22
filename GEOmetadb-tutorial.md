@@ -8,7 +8,7 @@ Learn where to find expression datasets, and how to find the metadata using the 
 ### Duration
 Estimated time: 1 hour
 
-(Actual) time taken: 
+(Actual) time taken: 2 hours
 
 ***
 
