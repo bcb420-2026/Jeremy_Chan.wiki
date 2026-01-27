@@ -12,6 +12,11 @@ Estimated time: 1 hour
 
 ***
 
+### Link to worked tutorial
+The worked tutorial with all code can be found [here](https://github.com/bcb420-2026/Jeremy_Chan/blob/main/in_class_exercises/using_geometadb/geometadb-tutorial.Rmd)
+
+***
+
 ### Chapter 2: GEO Datatypes
 * Gene Expression Omnibus (GEO): [https://www.ncbi.nlm.nih.gov/geo/](https://www.ncbi.nlm.nih.gov/geo/)
 
