@@ -11,5 +11,6 @@ This page will be used to store my journal entries as the semester progresses.
 * [Docker (last edited January 9th, 2026)](https://github.com/bcb420-2026/Jeremy_Chan/wiki/Docker)
 * [Course info + R basics + Bioinfo basics (last edited January 19th, 2026)](https://github.com/bcb420-2026/Jeremy_Chan/wiki/Review:-Course-info---R-basics---Bioinformatics-basics)
 * [GEOmetadb tutorial (last edited January 21st, 2026)](https://github.com/bcb420-2026/Jeremy_Chan/wiki/GEOmetadb-tutorial)
+* [Assignment 1 (last edited January 28th, 2026)](https://github.com/bcb420-2026/Jeremy_Chan/wiki/Journal-for-Assignment-1)
 
 {{CC-BY}}
