@@ -10,7 +10,7 @@ Estimated time: 1 hour
 ***
 
 ### Link to worked tutorial
-The filled in tutorial can be found here ([Rmd](https://github.com/bcb420-2026/Jeremy_Chan/blob/main/in_class_exercises/RMarkdown_Tutorial/blank_all_about_me.Rmd) and [html](https://github.com/bcb420-2026/Jeremy_Chan/blob/main/in_class_exercises/RMarkdown_Tutorial/blank_all_about_me.html).
+The filled in tutorial can be found here ([Rmd]() and [html]()).
 
 ***
 
