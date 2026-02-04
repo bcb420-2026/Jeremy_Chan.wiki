@@ -5,6 +5,7 @@ Familiarise myself with identifier mapping using the tutorial given in class.
 
 ### Duration
 Estimated time: 1 hour
+
 (Actual) time taken: 2 hours
 
 ***
