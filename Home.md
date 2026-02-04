@@ -13,5 +13,6 @@ This page will be used to store my journal entries as the semester progresses.
 * [GEOmetadb tutorial (last edited January 21st, 2026)](https://github.com/bcb420-2026/Jeremy_Chan/wiki/GEOmetadb-tutorial)
 * [Assignment 1 (last edited January 28th, 2026)](https://github.com/bcb420-2026/Jeremy_Chan/wiki/Journal-for-Assignment-1)
 * [RMarkdown Tutorial (last edited January 28th, 2026)](https://github.com/bcb420-2026/Jeremy_Chan/wiki/RMarkdown-Tutorial)
+* [Identifier mapping (last edited February 4th, 2026)](https://github.com/bcb420-2026/Jeremy_Chan/wiki/Identifier-mapping)
 
 {{CC-BY}}
