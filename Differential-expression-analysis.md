@@ -11,7 +11,7 @@ Estimated time: 1 hour
 ***
 
 ### Link to worked tutorial
-The filled in tutorial can be found here ([Rmd]() and [html]()).
+No worked tutorial for this exercise.
 
 ***
 
