@@ -14,5 +14,6 @@ This page will be used to store my journal entries as the semester progresses.
 * [Assignment 1 (last edited January 28th, 2026)](https://github.com/bcb420-2026/Jeremy_Chan/wiki/Journal-for-Assignment-1)
 * [RMarkdown Tutorial (last edited January 28th, 2026)](https://github.com/bcb420-2026/Jeremy_Chan/wiki/RMarkdown-Tutorial)
 * [Identifier mapping (last edited February 4th, 2026)](https://github.com/bcb420-2026/Jeremy_Chan/wiki/Identifier-mapping)
+* [Normalisation (last edited February 4th, 2026)](https://github.com/bcb420-2026/Jeremy_Chan/wiki/Normalisation)
 
 {{CC-BY}}
