@@ -6,7 +6,7 @@ Familiarise myself with data normalisation using the tutorial given in class.
 ### Duration
 Estimated time: 1 hour
 
-(Actual) time taken: 
+(Actual) time taken: 1.5 hours
 
 ***
 
