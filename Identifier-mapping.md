@@ -34,3 +34,7 @@ When trying to use dplyr's select() to only select for the gene_id column, error
 * Yes, but ensure that the correct GEO record is being pulled
 * Also, need to ensure that column names are consistent, otherwise the code needs to change a little
 
+***
+
+### Conclusions
+Definitely more comfortable with working with biomaRt and mapping now! I think this method works a lot better compared to the SQL queries that we were trying to do in the GEOMetaDb tutorial. There are still a few things I'm confused about, like why one of the IDs disappeared after mapping? I'm thinking it might be because that ID doesn't exist?
