@@ -11,7 +11,7 @@ Estimated time: 1 hour
 ***
 
 ### Link to worked tutorial
-The filled in tutorial can be found here ([Rmd](https://github.com/bcb420-2026/Jeremy_Chan/blob/main/in_class_exercises/normalization/06-exercises.Rmd) and [html](https://github.com/bcb420-2026/Jeremy_Chan/blob/main/in_class_exercises/id_mapping/docs/exercises.html)).
+The filled in tutorial can be found here ([Rmd](https://github.com/bcb420-2026/Jeremy_Chan/blob/main/in_class_exercises/normalization/06-exercises.Rmd) and [html](https://github.com/bcb420-2026/Jeremy_Chan/blob/main/in_class_exercises/normalization/docs/exercises.html)).
 
 ***
 
