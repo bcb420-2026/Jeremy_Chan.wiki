@@ -16,6 +16,12 @@ Total: 16 hours
 
 ***
 
+### Link to assignment
+
+See the (raw Rmd file)[https://github.com/bcb420-2026/Jeremy_Chan/blob/main/A1_JeremyChan.Rmd] and the (html (formatted as a GitHub page))[https://bcb420-2026.github.io/Jeremy_Chan/A1_JeremyChan.html].
+
+***
+
 ### Dataset Selection
 * There was a note on the instruction page that we can use the GEOMetadb package that we worked on during class before to search for a dataset. I didn't want to use it because I found it confusing when I was working on it during the last exercise ([see the GEOMetadb journal entry](https://github.com/bcb420-2026/Jeremy_Chan/wiki/GEOmetadb-tutorial)).
 * Instead, I opted to search through GEO datasets on the [NCBI portal](https://www.ncbi.nlm.nih.gov/gds).
