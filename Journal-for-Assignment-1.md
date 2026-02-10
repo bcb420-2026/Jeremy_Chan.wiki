@@ -18,7 +18,7 @@ Total: 16 hours
 
 ### Link to assignment
 
-See the (raw Rmd file)[https://github.com/bcb420-2026/Jeremy_Chan/blob/main/A1_JeremyChan.Rmd] and the (html (formatted as a GitHub page))[https://bcb420-2026.github.io/Jeremy_Chan/A1_JeremyChan.html].
+See the [raw Rmd file](https://github.com/bcb420-2026/Jeremy_Chan/blob/main/A1_JeremyChan.Rmd) and the [html (formatted as a GitHub page)](https://bcb420-2026.github.io/Jeremy_Chan/A1_JeremyChan.html).
 
 ***
 
