@@ -16,5 +16,6 @@ This page will be used to store my journal entries as the semester progresses.
 * [Identifier mapping (last edited February 4th, 2026)](https://github.com/bcb420-2026/Jeremy_Chan/wiki/Identifier-mapping)
 * [Normalisation (last edited February 4th, 2026)](https://github.com/bcb420-2026/Jeremy_Chan/wiki/Normalisation)
 * [Differential expression analysis (last edited February 4th, 2026)](https://github.com/bcb420-2026/Jeremy_Chan/wiki/Differential-expression-analysis)
+* [Annotation sources (last edited February 21st, 2026)](https://github.com/bcb420-2026/Jeremy_Chan/wiki/Annotation-sources)
 
 {{CC-BY}}
