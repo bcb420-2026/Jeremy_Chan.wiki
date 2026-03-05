@@ -19,5 +19,6 @@ This page will be used to store my journal entries as the semester progresses.
 * [Annotation sources (last edited February 21st, 2026)](https://github.com/bcb420-2026/Jeremy_Chan/wiki/Annotation-sources)
 * [g:Profiler (last edited March 3rd, 2026)](https://github.com/bcb420-2026/Jeremy_Chan/wiki/g:Profiler)
 * [GSEA (last edited March 4th, 2026)](https://github.com/bcb420-2026/Jeremy_Chan/wiki/GSEA)
+* [Assignment 2 ()](https://github.com/bcb420-2026/Jeremy_Chan/wiki/Journal-for-Assignment-2)
 
 {{CC-BY}}
