@@ -33,6 +33,13 @@ See the [raw Rmd file]() and the [html (formatted as a GitHub page)]().
   `arrange(logFC) %>%`
   `dplyr::select(gene, logFC)`
 `write.table(combo_naive_rnk, "Combo_vs_Naive_Ranked_Genes.rnk", sep = "\t", row.names = FALSE, col.names = FALSE)`
+- I tried using the gmt file from the most recent release on the [Bader Lab website](https://download.baderlab.org/EM_Genesets/) (March_02_2026/), but it gave me a weird error when I tried to run GSEA, for example:
+`GeneSets should have unique names. The lookup is case INsensitive. Found duplicate name: Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_02_2026_symbol.gmt#DRUG RESISTANCE OF KIT MUTANTS%REACTOME DATABASE ID RELEASE 95%9669937.`
+- So, I'm going to use the gmt file from the next most recent release (September_01_2025/) instead, as that gave me no errors when I ran it on the same exact code
+- I also noticed here that I should get the full list of genes from A1, instead of the genes that have FDR < 0.05 since we're running a fully non-thresholded analysis
+
+
+
 
 
 ***
