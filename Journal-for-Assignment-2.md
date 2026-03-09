@@ -38,9 +38,17 @@ See the [raw Rmd file]() and the [html (formatted as a GitHub page)]().
 - So, I'm going to use the gmt file from the next most recent release (September_01_2025/) instead, as that gave me no errors when I ran it on the same exact code
 - I also noticed here that I should get the full list of genes from A1, instead of the genes that have FDR < 0.05 since we're running a fully non-thresholded analysis
 
-
-
-
+### Visualize your Gene set Enrichment Analysis in Cytoscape (March 8th)
+- I didn't have the normalised RNAseq expression counts exported into a file (one of the things that is optional but recommended) when building an enrichment map
+- I went back into A1 and exported the normalised expression counts like this:
+`naive <- normalised_counts[, 1:3] # columns 1 to 3 are the naive samples` 
+`combo <- normalised_counts[, 7:9] # columns 7 to 9 are the combo treatment samples`
+`expression <- cbind(naive, combo) %>%`
+  `as.data.frame()`
+`write_delim(expression, "Combo_vs_Naive_Normalised_RNAseq_Counts.txt")`
+- I also made a .cls file by following the instructions found [here](https://cloud.genepattern.org/gp/pages/protocols/ClsFiles.html)
+- Started with the default settings for building the network but I found that there was a lot of smaller networks (and clusters after clustering)
+- I wanted to make the analysis tighter so I made the node FDR (from 0.05 to 0.01) and edge cut-off (from 0.425 to 0.68) smaller
 
 ***
 
