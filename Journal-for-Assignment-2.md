@@ -6,9 +6,12 @@ Record down steps and findings throughout the course of working on Assignment 2.
 ### Duration
 Estimated time: 24 hours
 
-(Actual) time taken: 
+(Actual) time taken: 14 hours
 - March 4th: 30 minutes
-- March 7th: 5pm start
+- March 7th: 6 hours
+- March 8th: 4 hours
+- March 9th: 2 hours
+- March 10th: 1.5 hour
 
 ***
 
@@ -53,4 +56,4 @@ See the [raw Rmd file]() and the [html (formatted as a GitHub page)]().
 ***
 
 ### Conclusion
-
+This assignment was fun! I liked being able to see a visual representation of the pathways in Cytoscape and also interpreting why or why not our results matched the original study, then finding other papers that were able to back up the pathways that weren't mentioned originally. I definitely think the in-class exercises were very useful again, but I think I could've possibly added more figures to back up what my report is trying to convey.
